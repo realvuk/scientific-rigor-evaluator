@@ -1,4 +1,4 @@
-# Scientific Rigor Evaluator v2.0 (Award-Standard AI Skill)
+# Scientific Rigor Evaluator (Award-Standard AI Skill)
 
 An empirically grounded, multi-pass AI agent skill that audits—and optionally revises or compares—academic AI/ML/NLP manuscripts (`ACL`, `EMNLP`, `NeurIPS`, `ICLR`) against statistical separators between **Best Papers**, **Standard Accepted**, and **Rejected** submissions, enhanced with multi-agent evaluation and revision workflows from **PaperOrchestra** (Song et al., 2026).
 
