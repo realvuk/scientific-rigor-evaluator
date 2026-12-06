@@ -1,0 +1,8 @@
+.env
+.DS_Store
+__pycache__/
+*.pyc
+*_audit.md
+*_worklog.json
+*_revised.tex
+sxs_*.md
